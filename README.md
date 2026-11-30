@@ -1,1 +1,1 @@
-https://github.com/Yukinomori123/ono-tebe-nado
+https://github.com/Yukinomori123/ono-tebe-nado-ad
